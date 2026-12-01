@@ -1,11 +1,11 @@
 {
   "gpu:7600": {
     "model": "XFX Speedster SWFT 210 Radeon RX 7600 Core Gaming 8GB (RX-76PSWFTFY)",
-    "fiyat": 23919,
+    "fiyat": 22499,
     "satici": 4,
     "link": "https://www.epey.com/ekran-karti/xfx-speedster-swft-210-radeon-rx-7600-core-gaming-8gb.html",
-    "seri": 1,
-    "son": "2026-11-24"
+    "seri": 2,
+    "son": "2026-12-01"
   },
   "gpu:b580": {
     "model": "Intel Arc B580",
@@ -16,36 +16,36 @@
     "son": "2026-10-09"
   },
   "gpu:5050": {
-    "model": "Asus Dual GeForce RTX 5050 OC (DUAL-RTX5050-O8G)",
-    "fiyat": 23038,
+    "model": "MSI GeForce RTX 5050 Gaming OC (G5050-8GC)",
+    "fiyat": 24839,
     "satici": 13,
-    "link": "https://www.epey.com/ekran-karti/asus-dual-geforce-rtx-5050-oc.html",
-    "seri": 2,
-    "son": "2026-11-18"
+    "link": "https://www.epey.com/ekran-karti/msi-geforce-rtx-5050-gaming-oc.html",
+    "seri": 1,
+    "son": "2026-12-01"
   },
   "gpu:5060": {
-    "model": "MSI GeForce RTX 5060 Shadow 2X OC (G5060-8S2C)",
-    "fiyat": 30785,
-    "satici": 10,
-    "link": "https://www.epey.com/ekran-karti/msi-geforce-rtx-5060-shadow-2x-oc.html",
+    "model": "Zotac Gaming GeForce RTX 5060 Twin Edge (ZT-B50600E-10M)",
+    "fiyat": 31463,
+    "satici": 9,
+    "link": "https://www.epey.com/ekran-karti/zotac-gaming-geforce-rtx-5060-twin-edge.html",
     "seri": 1,
-    "son": "2026-11-24"
+    "son": "2026-12-01"
   },
   "gpu:9060xt": {
-    "model": "Sapphire Pulse Radeon RX 9060 XT 16GB (11350-03-20G)",
-    "fiyat": 39285,
+    "model": "PowerColor Reaper Radeon RX 9060 XT 16GB (RX9060XT 16G-A)",
+    "fiyat": 38499,
     "satici": 5,
-    "link": "https://www.epey.com/ekran-karti/sapphire-pulse-radeon-rx-9060-xt-16gb.html",
+    "link": "https://www.epey.com/ekran-karti/powercolor-reaper-radeon-rx-9060-xt-16gb.html",
     "seri": 1,
-    "son": "2026-11-18"
+    "son": "2026-12-01"
   },
   "gpu:5060ti": {
     "model": "Palit GeForce RTX 5060 Ti Infinity 3 16GB (NE7506T019T1-GB2061S)",
-    "fiyat": 55474,
+    "fiyat": 52249,
     "satici": 8,
     "link": "https://www.epey.com/ekran-karti/palit-geforce-rtx-5060-ti-infinity-3-16gb.html",
-    "seri": 2,
-    "son": "2026-11-24"
+    "seri": 3,
+    "son": "2026-12-01"
   },
   "gpu:9070": {
     "model": "Gigabyte Radeon RX 9070 Gaming OC (GV-R9070GAMING OC-16GD)",
@@ -57,42 +57,42 @@
   },
   "gpu:5070": {
     "model": "Inno3D GeForce RTX 5070 Twin X2 (N50702-12D7-195064N)",
-    "fiyat": 59777,
+    "fiyat": 58199,
     "satici": 6,
     "link": "https://www.epey.com/ekran-karti/inno3d-geforce-rtx-5070-twin-x2.html",
-    "seri": 2,
-    "son": "2026-11-24"
+    "seri": 3,
+    "son": "2026-12-01"
   },
   "gpu:9070xt": {
     "model": "PowerColor Reaper Radeon RX 9070 XT (RX9070XT 16G-A)",
-    "fiyat": 61999,
+    "fiyat": 58999,
     "satici": 5,
     "link": "https://www.epey.com/ekran-karti/powercolor-reaper-radeon-rx-9070-xt.html",
-    "seri": 2,
-    "son": "2026-11-24"
+    "seri": 3,
+    "son": "2026-12-01"
   },
   "gpu:5070ti": {
     "model": "Palit GeForce RTX 5070 Ti GamingPro (NE7507T019T2-GB2031A)",
-    "fiyat": 90989,
-    "satici": 5,
+    "fiyat": 93538,
+    "satici": 3,
     "link": "https://www.epey.com/ekran-karti/palit-geforce-rtx-5070-ti-gamingpro.html",
-    "seri": 2,
-    "son": "2026-11-19"
+    "seri": 3,
+    "son": "2026-12-01"
   },
   "gpu:5080": {
     "model": "Gainward GeForce RTX 5080 Python III (NE75080019T2-GB2035T)",
-    "fiyat": 119600,
+    "fiyat": 120510,
     "satici": 4,
     "link": "https://www.epey.com/ekran-karti/gainward-geforce-rtx-5080-python-iii.html",
-    "seri": 3,
-    "son": "2026-11-24"
+    "seri": 4,
+    "son": "2026-12-01"
   },
   "gpu:5090": {
-    "model": "Gigabyte Aorus GeForce RTX 5090 Stealth Ice (GV-N5090AORUSST-ICE-32GD)",
-    "fiyat": 426000,
-    "satici": 4,
-    "link": "https://www.epey.com/ekran-karti/gigabyte-aorus-geforce-rtx-5090-stealth-ice.html",
+    "model": "Gigabyte GeForce RTX 5090 Gaming OC (GV-N5090GAMING OC-32GD)",
+    "fiyat": 425999,
+    "satici": 7,
+    "link": "https://www.epey.com/ekran-karti/gigabyte-geforce-rtx-5090-gaming-oc.html",
     "seri": 1,
-    "son": "2026-11-24"
+    "son": "2026-12-01"
   }
 }
