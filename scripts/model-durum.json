@@ -1,11 +1,11 @@
 {
   "gpu:7600": {
-    "model": "XFX Speedster SWFT 210 Radeon RX 7600 Core Gaming 8GB (RX-76PSWFTFY)",
-    "fiyat": 24439,
-    "satici": 3,
-    "link": "https://www.epey.com/ekran-karti/xfx-speedster-swft-210-radeon-rx-7600-core-gaming-8gb.html",
-    "seri": 4,
-    "son": "2026-12-14"
+    "model": "Asus Dual Radeon RX 7600 Evo OC Edition (DUAL-RX7600-O8G-EVO)",
+    "fiyat": 26200,
+    "satici": 8,
+    "link": "https://www.epey.com/ekran-karti/asus-dual-radeon-rx-7600-evo-oc-edition.html",
+    "seri": 1,
+    "son": "2026-12-16"
   },
   "gpu:b580": {
     "model": "Intel Arc B580",
@@ -44,8 +44,8 @@
     "fiyat": 52699,
     "satici": 9,
     "link": "https://www.epey.com/ekran-karti/palit-geforce-rtx-5060-ti-infinity-3-16gb.html",
-    "seri": 4,
-    "son": "2026-12-14"
+    "seri": 5,
+    "son": "2026-12-16"
   },
   "gpu:9070": {
     "model": "PowerColor Reaper Radeon RX 9070 (RX9070 16G-A)",
