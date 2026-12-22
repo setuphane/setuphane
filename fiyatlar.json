@@ -76,9 +76,9 @@
    "tarih": "2026-12-14T07:01:40.119Z"
   },
   "cpu:9950x3d": {
-   "fiyat": 35845,
+   "fiyat": 35784,
    "ad": "Ryzen 9 9950X3D",
-   "tarih": "2026-12-17T07:01:27.041Z"
+   "tarih": "2026-12-22T07:01:21.768Z"
   },
   "cpu:9800x3d": {
    "fiyat": 22544,
@@ -191,9 +191,9 @@
    "tarih": "2026-10-21T07:01:59.887Z"
   },
   "gpu:5080": {
-   "fiyat": 130639,
+   "fiyat": 130999,
    "ad": "GeForce RTX 5080 16 GB (Zotac Solid Core OC)",
-   "tarih": "2026-12-01T07:01:21.083Z"
+   "tarih": "2026-12-22T07:01:21.768Z"
   },
   "psu:550": {
    "fiyat": 2499,
@@ -216,9 +216,9 @@
    "tarih": "2026-11-12T07:01:20.536Z"
   },
   "gpu:5050": {
-   "fiyat": 26276,
+   "fiyat": 26419,
    "ad": "GeForce RTX 5050 8 GB (Asus Dual OC)",
-   "tarih": "2026-12-22T06:45:41.193Z"
+   "tarih": "2026-12-22T07:01:21.768Z"
   },
   "cpu:245kf": {
    "fiyat": 8799,
@@ -236,9 +236,9 @@
    "tarih": "2026-12-14T07:01:40.119Z"
   },
   "cpu:270k": {
-   "fiyat": 19000,
+   "fiyat": 18750,
    "ad": "Core Ultra 7 270K Plus",
-   "tarih": "2026-12-14T07:01:40.119Z"
+   "tarih": "2026-12-22T07:01:21.768Z"
   },
   "anakart:AM5-3": {
    "fiyat": 20599,
@@ -261,9 +261,9 @@
    "tarih": "2026-12-21T06:24:50.014Z"
   },
   "kasa:5": {
-   "fiyat": 11501,
+   "fiyat": 11219,
    "ad": "Premium camlı vitrin kasa (Lian Li O11 Dynamic EVO RGB)",
-   "tarih": "2026-12-18T07:01:23.251Z"
+   "tarih": "2026-12-22T07:01:21.768Z"
   },
   "cpu:285k": {
    "fiyat": 28382,
@@ -281,9 +281,9 @@
    "tarih": "2026-12-10T07:18:57.954Z"
   },
   "kasa:1": {
-   "fiyat": 2599,
+   "fiyat": 2499,
    "ad": "Mesh ön panelli kasa (NZXT H3 Flow)",
-   "tarih": "2026-12-14T07:01:40.119Z"
+   "tarih": "2026-12-22T07:01:21.768Z"
   },
   "sogutucu:aio360": {
    "fiyat": 3979,
@@ -291,5 +291,5 @@
    "tarih": "2026-12-01T07:01:21.083Z"
   }
  },
- "guncelleme": "2026-12-22T06:45:41.193Z"
+ "guncelleme": "2026-12-22T07:01:21.768Z"
 }
