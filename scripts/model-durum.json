@@ -24,20 +24,20 @@
     "son": "2026-12-18"
   },
   "gpu:5060": {
-    "model": "Zotac Gaming GeForce RTX 5060 Twin Edge (ZT-B50600E-10M)",
+    "model": "Gigabyte GeForce RTX 5060 Windforce OC 8G (GV-N5060WF2OC-8GD)",
     "fiyat": 32735,
-    "satici": 6,
-    "link": "https://www.epey.com/ekran-karti/zotac-gaming-geforce-rtx-5060-twin-edge.html",
+    "satici": 10,
+    "link": "https://www.epey.com/ekran-karti/gigabyte-geforce-rtx-5060-windforce-oc-8g.html",
     "seri": 1,
-    "son": "2026-12-18"
+    "son": "2026-12-22"
   },
   "gpu:9060xt": {
-    "model": "PowerColor Reaper Radeon RX 9060 XT 16GB (RX9060XT 16G-A)",
-    "fiyat": 42499,
+    "model": "Asus Dual Radeon RX 9060 XT 16GB (DUAL-RX9060XT-16G)",
+    "fiyat": 43490,
     "satici": 9,
-    "link": "https://www.epey.com/ekran-karti/powercolor-reaper-radeon-rx-9060-xt-16gb.html",
-    "seri": 3,
-    "son": "2026-12-18"
+    "link": "https://www.epey.com/ekran-karti/asus-dual-radeon-rx-9060-xt-16gb.html",
+    "seri": 1,
+    "son": "2026-12-22"
   },
   "gpu:5060ti": {
     "model": "Palit GeForce RTX 5060 Ti Infinity 3 16GB (NE7506T019T1-GB2061S)",
